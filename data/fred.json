@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:05:10.636763+00:00",
+  "generated_at": "2026-12-02T16:56:54.918274+00:00",
   "source": "FRED (Federal Reserve Bank of St. Louis)",
   "t10y2y": {
     "status": "ok",
@@ -20,8 +20,8 @@
   "fedfunds": {
     "status": "ok",
     "value": 3.88,
-    "change": 0.13,
-    "date": "2026-10-01",
+    "change": 0.0,
+    "date": "2026-11-01",
     "label": "Effective Fed Funds Rate",
     "series_id": "FEDFUNDS"
   }
